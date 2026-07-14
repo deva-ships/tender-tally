@@ -1,0 +1,31 @@
+# ---- real / private client data (never publish) ----
+.private/
+input/
+output/
+sample/
+pages/
+# built comparison workbooks (except the anonymized demo under examples/)
+*.xlsx
+!tender-comparison/examples/*.xlsx
+
+# ---- python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---- editor / OS ----
+.DS_Store
+.idea/
+.vscode/
+
+# ---- local Claude config ----
+.claude/
+
+# ---- packaged skill archive (rebuild with scripts/package_skill.sh) ----
+tender-comparison.zip
