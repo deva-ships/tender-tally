@@ -1,13 +1,11 @@
 # TenderTally
 
-[![CI](https://github.com/devashishrane/tender-tally/actions/workflows/ci.yml/badge.svg)](https://github.com/devashishrane/tender-tally/actions/workflows/ci.yml)
+[![CI](https://github.com/deva-ships/tender-tally/actions/workflows/ci.yml/badge.svg)](https://github.com/deva-ships/tender-tally/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Turn a pile of vendor tenders for one building job into a single Excel file that compares every line item side by side, highlights the lowest rate per item, and ranks the vendors from cheapest to dearest.
 
 TenderTally ships as a [Claude skill](https://docs.claude.com/en/docs/claude-code/skills) called `tender-comparison`. The same scripts also run on their own from the command line.
-
-> Note: adjust the badge URLs above if your GitHub owner or repo name differs from `devashishrane/tender-tally`.
 
 ## The problem
 

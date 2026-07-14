@@ -5,7 +5,6 @@ description = "Compare construction and interior fit-out tenders item by item an
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
-authors = [{ name = "Devashish Rane" }]
 dependencies = ["openpyxl>=3.1", "pymupdf>=1.24"]
 
 [project.optional-dependencies]
